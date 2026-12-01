@@ -1,0 +1,8 @@
+Model,CV macro-F1,CV macro-F1 std,CV accuracy,Test accuracy,Test macro-F1,Selected
+Random Forest,0.727,0.015,0.7,0.727,0.752,True
+Random Forest (tuned),0.722,0.011,0.697,0.722,0.744,False
+Gradient Boosting,0.713,0.012,0.69,0.721,0.741,False
+Logistic Regression,0.686,0.013,0.673,0.691,0.703,False
+KNN (k=15),0.676,0.014,0.659,0.693,0.709,False
+Decision Tree,0.664,0.012,0.631,0.642,0.685,False
+Baseline (majority),0.21,0.0,0.46,0.46,0.21,False

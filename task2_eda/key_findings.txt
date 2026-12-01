@@ -1,0 +1,13 @@
+KEY FINDINGS (auto-generated from the data)
+
+1. Movies make up 69.7% of the catalogue (6,123) and TV Shows 30.3% (2,663).
+2. The most titles were added in 2019 (2,013).
+3. Top countries: United States (3,240), India (1,056), United Kingdom (638), Pakistan (420), Canada (271). Country is unknown for 287 titles.
+4. Pakistan has the highest TV-Show share among top countries (83%); India the lowest (8%).
+5. Top categories: International Movies (2,751), Dramas (2,423), Comedies (1,673), International TV Shows (1,348), Documentaries (869).
+6. Ratings skew mature: Adults 46%, Teens 43%, Kids 10% of titles (rest unrated). TV-MA is the most common rating (36%).
+7. 29% of titles have no director listed; most frequent director: Rajiv Chilaka (23 titles).
+8. Among the 8,499 titles with a known country, 62% were produced outside the United States.
+9. Median movie length is 98 min; 67% of TV shows have just one season.
+10. Most titles were released after 2000; 71% were released in 2015 or later, and the median gap between release and arrival on Netflix is 1 year(s).
+11. July is the busiest month for additions (827); February is the quietest (562).

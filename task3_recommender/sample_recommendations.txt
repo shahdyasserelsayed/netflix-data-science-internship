@@ -1,0 +1,55 @@
+
+=== Because you watched: Ganglands  [TV Show | France | TV-MA | Crime TV Shows, International TV Shows, TV Action & Adventure] ===
+                 title  similarity    type  country rating                                                     listed_in
+            Crime Time       0.875 TV Show   France  TV-MA Crime TV Shows, International TV Shows, TV Action & Adventure
+                 Lupin       0.875 TV Show   France  TV-MA Crime TV Shows, International TV Shows, TV Action & Adventure
+         Fatal Destiny       0.806 TV Show Pakistan  TV-MA Crime TV Shows, International TV Shows, TV Action & Adventure
+               Smoking       0.799 TV Show    Japan  TV-MA Crime TV Shows, International TV Shows, TV Action & Adventure
+          Agent Raghav       0.788 TV Show    India  TV-14 Crime TV Shows, International TV Shows, TV Action & Adventure
+          Monkey Twins       0.777 TV Show Thailand  TV-MA Crime TV Shows, International TV Shows, TV Action & Adventure
+             The Truth       0.777 TV Show Pakistan  TV-14 Crime TV Shows, International TV Shows, TV Action & Adventure
+The Eagle of El-Se'eed       0.777 TV Show Pakistan  TV-14 Crime TV Shows, International TV Shows, TV Action & Adventure
+
+=== Because you watched: Midnight Mass  [TV Show | United States | TV-MA | TV Dramas, TV Horror, TV Mysteries] ===
+                     title  similarity    type       country rating                          listed_in
+                   Ratched       0.910 TV Show United States  TV-MA TV Dramas, TV Horror, TV Mysteries
+   Brand New Cherry Flavor       0.910 TV Show United States  TV-MA TV Dramas, TV Horror, TV Mysteries
+The Haunting of Hill House       0.910 TV Show United States  TV-MA TV Dramas, TV Horror, TV Mysteries
+ The Haunting of Bly Manor       0.910 TV Show United States  TV-MA TV Dramas, TV Horror, TV Mysteries
+             The Originals       0.889 TV Show United States  TV-14 TV Dramas, TV Horror, TV Mysteries
+                  The Mist       0.880 TV Show        Canada  TV-MA TV Dramas, TV Horror, TV Mysteries
+                 Lost Girl       0.859 TV Show        Canada  TV-14 TV Dramas, TV Horror, TV Mysteries
+            Penny Dreadful       0.851 TV Show       Ireland  TV-MA TV Dramas, TV Horror, TV Mysteries
+
+=== Because you watched: The Great British Baking Show  [TV Show | United Kingdom | TV-14 | British TV Shows, Reality TV] ===
+                                     title  similarity    type        country rating                                            listed_in
+                       Operation Gold Rush       0.839 TV Show United Kingdom  TV-14                         British TV Shows, Reality TV
+                                  21 Again       0.805 TV Show United Kingdom  TV-MA                         British TV Shows, Reality TV
+The Great British Baking Show: Masterclass       0.805 TV Show United Kingdom  TV-PG                         British TV Shows, Reality TV
+                           The Repair Shop       0.805 TV Show United Kingdom  TV-PG                         British TV Shows, Reality TV
+                             The Big Catch       0.805 TV Show United Kingdom  TV-PG                         British TV Shows, Reality TV
+               Mary Portas: Secret Shopper       0.774 TV Show United Kingdom  TV-14 British TV Shows, International TV Shows, Reality TV
+                           Kitten Rescuers       0.774 TV Show United Kingdom  TV-14 British TV Shows, International TV Shows, Reality TV
+                        Win the Wilderness       0.774 TV Show United Kingdom  TV-14 British TV Shows, International TV Shows, Reality TV
+
+=== Because you watched: Sankofa  [Movie | United States | TV-MA | Dramas, Independent Movies, International Movies] ===
+                    title  similarity  type       country rating                                        listed_in
+LSD: Love, Sex Aur Dhokha       0.560 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+               Dagh Ujala       0.553 Movie United States  TV-MA Dramas, Independent Movies, International Movies
+           Traffic Signal       0.553 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+                    Udaan       0.548 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+                  Garbage       0.548 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+                    Mandi       0.548 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+                  Michael       0.543 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+                     I Am       0.543 Movie         India  TV-MA Dramas, Independent Movies, International Movies
+
+=== Because you watched: Motu Patlu in Wonderland  [Movie | India | TV-Y7 | Children & Family Movies, Music & Musicals] ===
+                                                       title  similarity  type country rating                                            listed_in
+Motu Patlu Kung Fu Kings 4 The Challenge of Kung Fu Brothers       1.000 Movie   India  TV-Y7           Children & Family Movies, Music & Musicals
+                    Motu Patlu in Hong Kong: Kung Fu Kings 3       1.000 Movie   India  TV-Y7           Children & Family Movies, Music & Musicals
+                              Motu Patlu in the City of Gold       0.938 Movie   India  TV-Y7 Children & Family Movies, Comedies, Music & Musicals
+                             Motu Patlu in the Game of Zones       0.938 Movie   India  TV-Y7 Children & Family Movies, Comedies, Music & Musicals
+                                Shiva: Journey to Plunotaria       0.815 Movie   India  TV-Y7                             Children & Family Movies
+                                           Shiva VS Autobots       0.815 Movie   India  TV-Y7                             Children & Family Movies
+       Motu Patlu the Superheroes – Super Villains from Mars       0.815 Movie   India  TV-Y7                             Children & Family Movies
+                                    Motu Patlu: Mission Moon       0.742 Movie   India  TV-Y7                   Children & Family Movies, Comedies

@@ -1,0 +1,14 @@
+g,Kids,Teens,Adults,n_titles
+International Movies,0.021,0.525,0.454,2715
+Dramas,0.015,0.482,0.503,2394
+Comedies,0.068,0.563,0.37,1658
+International TV Shows,0.02,0.449,0.531,1346
+Action & Adventure,0.002,0.502,0.496,849
+Documentaries,0.061,0.528,0.411,847
+TV Dramas,0.012,0.417,0.571,760
+Independent Movies,0.007,0.263,0.73,738
+Children & Family Movies,0.516,0.482,0.002,641
+Romantic Movies,0.028,0.637,0.335,612
+TV Comedies,0.19,0.344,0.466,573
+Thrillers,0.0,0.315,0.685,571
+Kids' TV,0.908,0.092,0.0,448

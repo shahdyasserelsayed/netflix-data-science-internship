@@ -1,0 +1,16 @@
+Selection rule: highest 5-fold CV macro-F1 on the training set (test set not used for selection).
+Selected: Random Forest (CV macro-F1 0.727 +- 0.015); runner-up Random Forest (tuned) 0.722; gap 0.005 (within one CV standard deviation).
+Note: the grid-search parameters below belong to the 'Random Forest (tuned)' candidate only, NOT to the selected model ('Random Forest') - it uses the fixed settings n_estimators=300, min_samples_leaf=2.
+Tuned-candidate params: {'clf__max_depth': 20, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 200}
+Test metrics are reported for comparison and were not used for model selection.
+
+Held-out test report for the selected model (Random Forest):
+              precision    recall  f1-score   support
+
+      Adults      0.742     0.738     0.740       801
+        Kids      0.820     0.829     0.824       181
+       Teens      0.690     0.692     0.691       759
+
+    accuracy                          0.727      1741
+   macro avg      0.750     0.753     0.752      1741
+weighted avg      0.727     0.727     0.727      1741

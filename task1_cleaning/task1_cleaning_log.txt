@@ -1,0 +1,77 @@
+STEP 1 - Imported dataset: 8790 rows x 10 columns
+Columns: ['show_id', 'type', 'title', 'director', 'country', 'date_added', 'release_year', 'rating', 'duration', 'listed_in']
+
+Data types:
+show_id         object
+type            object
+title           object
+director        object
+country         object
+date_added      object
+release_year     int64
+rating          object
+duration        object
+listed_in       object
+
+STEP 2 - Missing / duplicate analysis
+Real nulls per column:
+show_id         0
+type            0
+title           0
+director        0
+country         0
+date_added      0
+release_year    0
+rating          0
+duration        0
+listed_in       0
+
+Hidden missing values (placeholder text 'Not Given'): {'director': 2588, 'country': 287}
+Exact duplicate rows: 0
+Content duplicates (identical except show_id): 4
+Duplicate show_id: 0
+
+STEP 3 - Cleaning
+Removed 4 content-duplicate rows -> 8786 rows remain
+Replaced 'Not Given' with 'Unknown' in director and country (missing-value flags kept)
+Parsed date_added to datetime (unparseable: 0)
+
+STEP 4 - Transformations / feature engineering
+Titles added before their release year: 14 -> years_to_netflix clipped to 0
+is_international: 5259 non-US, 3240 US, 287 unknown country left as missing (not treated as international)
+Created: year_added, month_added, month_name, weekday_added, years_to_netflix, duration_value/unit, duration_min, n_seasons, rating_group, genres, primary_genre, n_genres, is_international, title_length, type_code, decade
+
+STEP 5 - Final validation and export
+Clean shape: (8786, 29); saved to data/netflix_clean.csv
+
+Clean-data sample (first 3 rows):
+                                     0                                                              1                                   2
+show_id                             s1                                                             s3                                  s6
+type                             Movie                                                        TV Show                             TV Show
+title             Dick Johnson Is Dead                                                      Ganglands                       Midnight Mass
+director               Kirsten Johnson                                                Julien Leclercq                       Mike Flanagan
+country                  United States                                                         France                       United States
+date_added                  2021-09-25                                                     2021-09-24                          2021-09-24
+release_year                      2020                                                           2021                                2021
+rating                           PG-13                                                          TV-MA                               TV-MA
+duration                        90 min                                                       1 Season                            1 Season
+listed_in                Documentaries  Crime TV Shows, International TV Shows, TV Action & Adventure  TV Dramas, TV Horror, TV Mysteries
+director_missing                     0                                                              0                                   0
+country_missing                      0                                                              0                                   0
+year_added                        2021                                                           2021                                2021
+month_added                          9                                                              9                                   9
+month_name                   September                                                      September                           September
+weekday_added                 Saturday                                                         Friday                              Friday
+years_to_netflix                     1                                                              0                                   0
+duration_value                      90                                                              1                                   1
+duration_unit                      min                                                        Seasons                             Seasons
+duration_min                      90.0                                                            NaN                                 NaN
+n_seasons                          NaN                                                            1.0                                 1.0
+rating_group                     Teens                                                         Adults                              Adults
+genres                   Documentaries    Crime TV Shows|International TV Shows|TV Action & Adventure    TV Dramas|TV Horror|TV Mysteries
+primary_genre            Documentaries                                                 Crime TV Shows                           TV Dramas
+n_genres                             1                                                              3                                   3
+is_international                     0                                                              1                                   0
+title_length                        20                                                              9                                  13
+type_code                            0                                                              1                                   1
+decade                            2020                                                           2020                                2020

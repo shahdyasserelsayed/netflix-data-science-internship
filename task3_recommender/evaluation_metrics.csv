@@ -1,0 +1,4 @@
+,mean_genre_jaccard,precision_at_10_shared_genre,same_type_rate,coverage,independent_evidence
+Random baseline,0.092,0.244,0.582,,reference only
+Content model (no genres),0.252,0.472,0.773,0.228,yes (genres not an input)
+Content model (full features),0.903,0.997,0.999,0.306,NO - circular (genres are inputs)

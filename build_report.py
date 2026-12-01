@@ -7,7 +7,7 @@ from reportlab.lib.units import cm
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Image, Table, TableStyle, PageBreak, KeepTogether
 from PIL import Image as PI
 
-GITHUB_URL = ""   # optional: repository URL, printed on the report title page when set
+GITHUB_URL = "https://github.com/shahdyasserelsayed/netflix-data-science-internship" 
 RED = colors.HexColor("#E50914")
 ss = getSampleStyleSheet()
 H1 = ParagraphStyle("H1", parent=ss["Heading1"], textColor=RED, fontSize=17, spaceAfter=8)
